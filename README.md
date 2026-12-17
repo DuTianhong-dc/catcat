@@ -12,6 +12,7 @@
 | `sim/models/` | MuJoCo 模型(cat3.3 现役 / cat3.4 在研) |
 | `firmware/` | STM32F407 固件(CAT_APP2.0)+ 协议与说明文档 |
 | `docs/` | 接线说明(定稿,含总图) |
+| `_transfer/s2stand/` | 第二网络(站立起身)中转包(含 cat4.0 MuJoCo 模型与训练交接资料;Windows MuJoCo 需纯 ASCII 路径故置于根下) |
 
 ## 快速指路
 
