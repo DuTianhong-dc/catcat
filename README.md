@@ -8,7 +8,7 @@
 
 | 目录 | 内容 |
 |---|---|
-| `cad/` | SolidWorks 设计(0.0 ~ 3.3 全系列)+ 复刻 BOM |
+| `cad/` | SolidWorks 设计(0.0 ~ 4.0 全系列,含 4.0 打印件与多版本包)+ 复刻 BOM |
 | `sim/models/` | MuJoCo 模型(cat3.3 现役 / cat3.4 在研) |
 | `firmware/` | STM32F407 固件(CAT_APP2.0)+ 协议与说明文档 |
 | `docs/` | 接线说明(定稿,含总图) |
